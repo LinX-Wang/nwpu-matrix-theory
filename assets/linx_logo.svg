@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1240" height="380" viewBox="0 0 1240 380">
+<path transform="matrix(1,0,0,1,25,20)" d="M32 27C24 24 21 24 20 27L195 131C210 140 214 146 203 156L3 323C0 326 3 327 8 325L281 220C300 213 305 205 302 199 283 188 265 175 250 165L222 145C267 135 311 139 366 157 356 140 325 113 296 91 281 79 275 76 260 73Z" fill="#041a4b"/>
+<path transform="matrix(1,0,0,1,25,20)" d="M306 79 500 1C504-1 505 0 502 4L382 139Z" fill="#00a4bb"/>
+<path transform="matrix(1,0,0,1,25,20)" d="M365 151 505 253C507 255 506 256 502 255L333 222C310 217 300 218 277 222L205 240C194 244 191 240 201 233L367 161C370.33335 158.33333 369.66667 155 365 151Z" fill="#00a4bb"/>
+<path transform="matrix(1,0,0,1,560,85)" d="M10 10H52V153H161V195H10Z" fill="#041a4b"/>
+<path transform="matrix(1,0,0,1,560,85)" d="M188 10H230V39H188ZM188 55H230V195H188Z" fill="#041a4b"/>
+<path transform="matrix(1,0,0,1,560,85)" d="M257 55H299V66C312 57 329 55 347 55 386 55 412 74 412 112V195H370V115C370 99 359 94 342 94 326 94 309 99 299 106V195H257Z" fill="#041a4b"/>
+<path transform="matrix(1,0,0,1,560,85)" d="M579 10H632L478 195H425Z" fill="#041a4b"/>
+<path transform="matrix(1,0,0,1,560,85)" d="M425 10H478L520 60 493 92Z" fill="#041a4b"/>
+<path transform="matrix(1,0,0,1,560,85)" d="M632 195H579L537 145 564 113Z" fill="#041a4b"/>
+</svg>
