@@ -53,7 +53,59 @@
 
 **2026A 实考补记**：施密特正交化、正交矩阵已在报告中单列标注，不并入 2011—2025 年真题频次统计。
 
+
+
+<!-- charts-gallery:start -->
+## 图表速览
+
+图表与当前考点索引报告一致，点击图片可查看高清原图。历史题号分布用于检索，不代表当学期必考范围。
+
+<p align="center">
+  <a href="assets/charts/%E8%80%83%E7%82%B9%E7%83%AD%E5%8A%9B%E5%9B%BE_%E5%A1%AB%E7%A9%BA%E5%8C%BA_2011%E2%80%942025.png"><img src="assets/charts/%E8%80%83%E7%82%B9%E7%83%AD%E5%8A%9B%E5%9B%BE_%E5%A1%AB%E7%A9%BA%E5%8C%BA_2011%E2%80%942025.png" alt="2011—2025 年填空区考点热力图" width="880"></a>
+</p>
+<p align="center"><strong>填空区考点热力图</strong> · 单元格为原卷小题号</p>
+
+<p align="center">
+  <a href="assets/charts/%E5%85%AD%E6%9D%A1%E6%A0%B8%E5%BF%83%E8%80%83%E7%82%B9%E5%85%B3%E8%81%94%E4%B8%BB%E7%BA%BF.png"><img src="assets/charts/%E5%85%AD%E6%9D%A1%E6%A0%B8%E5%BF%83%E8%80%83%E7%82%B9%E5%85%B3%E8%81%94%E4%B8%BB%E7%BA%BF.png" alt="六条核心考点关联主线" width="880"></a>
+</p>
+<p align="center"><strong>从结构到求解：六条核心考点关联主线</strong></p>
+
+<details>
+<summary><strong>展开查看：大题模块分布、学时阶段对比与 QR 题型变化</strong></summary>
+
+<p align="center">
+  <a href="assets/charts/%E8%80%83%E7%82%B9%E7%83%AD%E5%8A%9B%E5%9B%BE_%E5%A4%A7%E9%A2%98_2011%E2%80%942025.png"><img src="assets/charts/%E8%80%83%E7%82%B9%E7%83%AD%E5%8A%9B%E5%9B%BE_%E5%A4%A7%E9%A2%98_2011%E2%80%942025.png" alt="2011—2025 年大题模块分布" width="880"></a>
+</p>
+<p align="center">大题模块分布 · 单元格为原卷大题号；2018 年为反射构造，非完整 QR 分解。</p>
+
+<p align="center">
+  <a href="assets/charts/%E4%B8%A4%E4%B8%AA%E5%AD%A6%E6%97%B6%E9%98%B6%E6%AE%B5_%E5%B9%B4%E5%BA%A6%E5%87%BA%E7%8E%B0%E6%AF%94%E4%BE%8B.png"><img src="assets/charts/%E4%B8%A4%E4%B8%AA%E5%AD%A6%E6%97%B6%E9%98%B6%E6%AE%B5_%E5%B9%B4%E5%BA%A6%E5%87%BA%E7%8E%B0%E6%AF%94%E4%BE%8B.png" alt="两个学时阶段的年度出现比例" width="880"></a>
+</p>
+<p align="center">两个学时阶段对比 · 统计年度出现比例，不是题目分值占比。</p>
+
+<p align="center">
+  <a href="assets/charts/QR%E5%88%86%E8%A7%A3_%E8%BF%91%E4%BA%94%E5%B9%B4%E9%A2%98%E5%9E%8B%E5%8F%98%E5%8C%96.png"><img src="assets/charts/QR%E5%88%86%E8%A7%A3_%E8%BF%91%E4%BA%94%E5%B9%B4%E9%A2%98%E5%9E%8B%E5%8F%98%E5%8C%96.png" alt="2021—2025 年 QR 题型变化" width="880"></a>
+</p>
+<p align="center">近五年 QR 题型变化 · 2023 年未设完整 QR 大题。</p>
+
+</details>
+
+<!-- charts-gallery:end -->
+
 ## 历年真题
+
+<!-- exam-preview:start -->
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="03_%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%EF%BC%88%E5%88%86%E5%B9%B4%E6%97%A0%E7%95%99%E7%99%BD%E7%89%88%EF%BC%89/2025%E5%B9%B4_%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E7%9F%A9%E9%98%B5%E8%AE%BA%E8%AF%95%E5%8D%B7.pdf"><img src="assets/preview_exam_2025.png" alt="2025 年分年试卷第一页预览" width="330"></a></td>
+    <td align="center" width="50%"><a href="04_%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%EF%BC%88%E6%95%B4%E5%90%88%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88%EF%BC%89/%E7%9F%A9%E9%98%B5%E8%AE%BA_2011%E2%80%942025%E5%B9%B4%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7_%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88.pdf"><img src="assets/preview_exam_workbook.png" alt="整合留白练习版第一页预览" width="330"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>2025 年分年试卷</strong><br>分年无留白版 · 15 份独立 PDF</td>
+    <td align="center"><strong>整合留白练习版</strong><br>2011—2025 年合订 · 151 页</td>
+  </tr>
+</table>
+<!-- exam-preview:end -->
 
 - **分年无留白版**：2011—2025 年，共 15 份独立 PDF，适合浏览题目、按年份查找或配合精讲练习。
 - **整合留白练习版**：2011—2025 年合订，共 151 页，题后保留作答空间，适合打印或平板书写。
@@ -113,11 +165,26 @@
   </tbody>
 </table>
 
-[阅读整合留白练习版](04_%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%EF%BC%88%E6%95%B4%E5%90%88%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88%EF%BC%89/%E7%9F%A9%E9%98%B5%E8%AE%BA_2011%E2%80%942025%E5%B9%B4%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7_%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88.pdf) · [直接下载 PDF](https://github.com/LinX-Wang/nwpu-matrix-theory/raw/refs/heads/main/04_%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%EF%BC%88%E6%95%B4%E5%90%88%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88%EF%BC%89/%E7%9F%A9%E9%98%B5%E8%AE%BA_2011%E2%80%942025%E5%B9%B4%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7_%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88.pdf)
+<p align="center">
+  <a href="04_%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%EF%BC%88%E6%95%B4%E5%90%88%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88%EF%BC%89/%E7%9F%A9%E9%98%B5%E8%AE%BA_2011%E2%80%942025%E5%B9%B4%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7_%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88.pdf">阅读整合留白练习版</a> · <a href="https://github.com/LinX-Wang/nwpu-matrix-theory/raw/refs/heads/main/04_%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%EF%BC%88%E6%95%B4%E5%90%88%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88%EF%BC%89/%E7%9F%A9%E9%98%B5%E8%AE%BA_2011%E2%80%942025%E5%B9%B4%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7_%E7%95%99%E7%99%BD%E7%BB%83%E4%B9%A0%E7%89%88.pdf">直接下载 PDF</a>
+</p>
 
 ## 课程教材
 
 两本书均为老师指定使用的教材。**本仓库两份报告主要依据程云鹏等《矩阵论》第三版（西北工业大学出版社）编写**，教材页码与章节定位以该书为准。
+
+<!-- textbook-preview:start -->
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="01_%E8%AF%BE%E7%A8%8B%E6%95%99%E6%9D%90/%E7%9F%A9%E9%98%B5%E8%AE%BA%EF%BC%88%E7%AC%AC3%E7%89%88%EF%BC%89_%E7%A8%8B%E4%BA%91%E9%B9%8F%E7%AD%89_%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf"><img src="assets/cover_textbook_01_main.png" alt="程云鹏等《矩阵论》第三版原 PDF 扉页" height="320"></a></td>
+    <td align="center" width="50%"><a href="01_%E8%AF%BE%E7%A8%8B%E6%95%99%E6%9D%90/%E7%9F%A9%E9%98%B5%E8%AE%BA%E7%AE%80%E6%98%8E%E6%95%99%E7%A8%8B%EF%BC%88%E7%AC%AC3%E7%89%88%EF%BC%89_%E7%A7%91%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf"><img src="assets/cover_textbook_02_brief.png" alt="《矩阵论简明教程》第三版教材封面" height="320"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>报告配套主教材</strong><br>《矩阵论》第三版 · 西北工业大学出版社<br><sub>现有 PDF 以扉页起始，此处展示原扉页。</sub></td>
+    <td align="center"><strong>另一部指定教材</strong><br>《矩阵论简明教程》第三版 · 科学出版社</td>
+  </tr>
+</table>
+<!-- textbook-preview:end -->
 
 <table align="center">
   <thead>
@@ -158,7 +225,7 @@
   2025年_西北工业大学矩阵论试卷.pdf
 04_历年真题（整合留白练习版）/
   矩阵论_2011—2025年历年试卷_留白练习版.pdf
-assets/                       封面、校名字标与 LinX 出品标识
+assets/                       封面、试卷预览、考点图表与出品标识
 ```
 
 分年试卷文件夹仅收录 PDF。仓库不包含讲义源码、编译中间文件或审校记录。
