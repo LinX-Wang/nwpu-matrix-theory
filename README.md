@@ -66,17 +66,12 @@
 <p align="center"><strong>填空区考点热力图</strong> · 单元格为原卷小题号</p>
 
 <p align="center">
-  <a href="assets/charts/%E5%85%AD%E6%9D%A1%E6%A0%B8%E5%BF%83%E8%80%83%E7%82%B9%E5%85%B3%E8%81%94%E4%B8%BB%E7%BA%BF.png"><img src="assets/charts/%E5%85%AD%E6%9D%A1%E6%A0%B8%E5%BF%83%E8%80%83%E7%82%B9%E5%85%B3%E8%81%94%E4%B8%BB%E7%BA%BF.png" alt="六条核心考点关联主线" width="880"></a>
-</p>
-<p align="center"><strong>从结构到求解：六条核心考点关联主线</strong></p>
-
-<details>
-<summary><strong>展开查看：大题模块分布、学时阶段对比与 QR 题型变化</strong></summary>
-
-<p align="center">
   <a href="assets/charts/%E5%8E%86%E5%B9%B4%E5%A4%A7%E9%A2%98%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83.png"><img src="assets/charts/%E5%8E%86%E5%B9%B4%E5%A4%A7%E9%A2%98%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83.png" alt="2011—2025 年大题模块分布" width="880"></a>
 </p>
-<p align="center">大题模块分布 · 单元格为原卷大题号；2018 年为反射构造，非完整 QR 分解。</p>
+<p align="center"><strong>大题模块分布</strong> · 单元格为原卷大题号；2018 年为反射构造，非完整 QR 分解。</p>
+
+<details>
+<summary><strong>展开查看：学时阶段对比与 QR 题型变化</strong></summary>
 
 <p align="center">
   <a href="assets/charts/%E4%B8%A4%E4%B8%AA%E5%AD%A6%E6%97%B6%E9%98%B6%E6%AE%B5_%E5%B9%B4%E5%BA%A6%E5%87%BA%E7%8E%B0%E6%AF%94%E4%BE%8B.png"><img src="assets/charts/%E4%B8%A4%E4%B8%AA%E5%AD%A6%E6%97%B6%E9%98%B6%E6%AE%B5_%E5%B9%B4%E5%BA%A6%E5%87%BA%E7%8E%B0%E6%AF%94%E4%BE%8B.png" alt="两个学时阶段的年度出现比例" width="880"></a>
