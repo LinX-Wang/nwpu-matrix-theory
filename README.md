@@ -61,7 +61,7 @@
 热力图依据当前考点索引报告的题号数据重绘，其余图示摘自报告。点击图片可查看高清图。
 
 <p align="center">
-  <a href="assets/charts/%E5%8E%86%E5%B9%B4%E5%A1%AB%E7%A9%BA%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83.png"><img src="assets/charts/%E5%8E%86%E5%B9%B4%E5%A1%AB%E7%A9%BA%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83.png" alt="2011—2025 年填空区考点热力图" width="880"></a>
+  <a href="assets/charts/%E5%8E%86%E5%B9%B4%E5%A1%AB%E7%A9%BA%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83_%E6%96%B0%E7%89%88.png"><img src="assets/charts/%E5%8E%86%E5%B9%B4%E5%A1%AB%E7%A9%BA%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83_%E6%96%B0%E7%89%88.png" alt="2011—2025 年填空区考点热力图" width="880"></a>
 </p>
 <p align="center"><strong>填空区考点热力图</strong> · 单元格为原卷小题号</p>
 
